@@ -1,0 +1,14 @@
+directories:
+  output: release
+  buildResources: build
+appId: com.naada.music
+productName: NAADA
+electronVersion: 45.6.2
+electronDist: C:\Users\PC Headquarters\Downloads\electron-v45.6.2-win32-x64
+files:
+  - filter:
+      - dist/**/*
+      - .output/**/*
+      - electron.cjs
+win:
+  target: portable
